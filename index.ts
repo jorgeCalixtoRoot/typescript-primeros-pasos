@@ -34,13 +34,19 @@ const newUser: usuario ={id:1,nombre:'Jorge',email:'algo@algo.com'}
 // console.log(personaje)
 
 
-let nombre:string = 'Jorge'
-let edad:number = 29
+// let nombre:string = 'Jorge'
+// let edad:number = 29
 
-let personaje: {nombre: string,edad: number } = {
-    nombre,
-    edad
-}
+// let personaje: {nombre: string,edad: number } = {
+//     nombre,
+//     edad
+// }
 
-console.log(personaje)
+// console.log(personaje)
 
+/* Batman */
+
+const nombre:string = 'Bruno diaz'
+const ArtesMarciales:string[] = ['karate','Aikido', 'Wing Chun', 'Jiu-Jitsu']
+const batman: {nombre: string, artesMarciales: string[] } = { nombre :nombre, artesMarciales: ArtesMarciales }
+console.log(batman)
