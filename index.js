@@ -29,4 +29,4 @@ var batman = {
     nombre: nombre,
     artesMarciales: ArtesMarciales
 };
-console.log(batman);
+console.log();
