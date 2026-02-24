@@ -15,10 +15,18 @@ var newUser = { id: 1, nombre: 'Jorge', email: 'algo@algo.com' };
 //     edad: edad
 // }
 // console.log(personaje)
-var nombre = 'Jorge';
-var edad = 29;
-var personaje = {
+// let nombre:string = 'Jorge'
+// let edad:number = 29
+// let personaje: {nombre: string,edad: number } = {
+//     nombre,
+//     edad
+// }
+// console.log(personaje)
+/* Batman */
+var nombre = 'Bruno diaz';
+var ArtesMarciales = ['karate', 'Aikido', 'Wing Chun', 'Jiu-Jitsu'];
+var batman = {
     nombre: nombre,
-    edad: edad
+    artesMarciales: ArtesMarciales
 };
-console.log(personaje);
+console.log(batman);
