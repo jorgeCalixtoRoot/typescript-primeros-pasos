@@ -51,5 +51,5 @@ const ArtesMarciales:string[] = ['karate','Aikido', 'Wing Chun', 'Jiu-Jitsu']
 const batman: {nombre: string, artesMarciales: string[] } = {
      nombre :nombre, 
      artesMarciales: ArtesMarciales 
-    }
+}
 console.log(batman)
